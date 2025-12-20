@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  description: MyString
+  pickup_address: MyString
+  delivery_address: MyString
+  status: 1
+  customer: one
+  courier: one
+
+two:
+  description: MyString
+  pickup_address: MyString
+  delivery_address: MyString
+  status: 1
+  customer: two
+  courier: two
